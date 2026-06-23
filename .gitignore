@@ -1,0 +1,32 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+*.min.js
+*.min.css
+
+# 临时文件
+_extracted.js
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel/
+
+# 敏感数据
+*.csv
+!public/sample.csv
+secrets/
